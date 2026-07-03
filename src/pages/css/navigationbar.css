@@ -1,0 +1,62 @@
+/* Styling for Navigation Bar Component */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #1a1a24;
+  color: #ffffff;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.navbar-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #c084fc;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li {
+  cursor: pointer;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+  color: #ffffff; /* Make sure menu option text is visible on dark navbar */
+}
+
+.navbar-menu li:hover {
+  background-color: #2e303a;
+}
+
+.navbar-menu li.active {
+  color: #c084fc;
+  font-weight: bold;
+  border-bottom: 2px solid #c084fc;
+  border-radius: 0;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background-color: #e53935;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #c62828;
+}
